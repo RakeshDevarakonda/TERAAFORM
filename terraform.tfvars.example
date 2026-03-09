@@ -1,0 +1,14 @@
+# Copy this file to 'terraform.tfvars' and add your credentials.
+# Do NOT commit 'terraform.tfvars' to any Git repository!
+
+# Bitbucket Username (e.g., user@example.com)
+bitbucket_username = "YOUR_BITBUCKET_USERNAME"
+
+# Bitbucket App Password (NOT your normal password)
+bitbucket_password = "YOUR_BITBUCKET_APP_PASSWORD"
+
+# Bitbucket Workspace ID
+bitbucket_workspace = "YOUR_BITBUCKET_WORKSPACE"
+
+# (Optional) Bitbucket Project Key (if you have projects)
+# bitbucket_project   = "PRO"
